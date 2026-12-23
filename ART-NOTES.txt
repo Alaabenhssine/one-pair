@@ -1,0 +1,13 @@
+ONE PAIR v0.9 SCENERY
+
+Generation mode: built-in image_gen tool, using assets/game/room-07.png as a style reference. Original generated PNGs copied unchanged.
+
+Assets (relative to this project):
+assets/game/temple-background-v09.png
+assets/game/temple-platform-v09.png
+assets/game/temple-door-v09.png
+
+Exact prompts and reference:
+assets/game/temple-v09-prompts.json
+
+Room thumbnail PNGs (temple-preview-01.png through -08.png) are captures rendered by the game. Characters and menu art were retained from the existing project.

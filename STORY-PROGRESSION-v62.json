@@ -1,0 +1,541 @@
+[
+  {
+    "room": 6,
+    "name": "The second shelf",
+    "new_shared_route": true,
+    "new_risk": [],
+    "steps": 15,
+    "intent": "The crate frees Coral's route; both friends then need a turn climbing to the upper door."
+  },
+  {
+    "room": 7,
+    "name": "A little courage",
+    "new_shared_route": true,
+    "new_risk": [],
+    "steps": 14,
+    "intent": "A reverse seesaw launch becomes a rescue: the high friend must return to the cap landing with the boots."
+  },
+  {
+    "room": 8,
+    "name": "Leapfrog stairs",
+    "new_shared_route": false,
+    "new_risk": [
+      "precise_leapfrog_landings"
+    ],
+    "steps": 14,
+    "intent": "Alternating passes carry both friends up a staircase neither can climb alone."
+  },
+  {
+    "room": 9,
+    "name": "Two waters",
+    "new_shared_route": false,
+    "new_risk": [
+      "narrow_water_stones"
+    ],
+    "steps": 11,
+    "intent": "Two coloured lakes leave one dry meeting place where every pass must happen."
+  },
+  {
+    "room": 10,
+    "name": "Garden gate",
+    "new_shared_route": false,
+    "new_risk": [
+      "pod"
+    ],
+    "steps": 12,
+    "intent": "Chapter finale: a fling, a crate step and a two-friend door."
+  },
+  {
+    "room": 11,
+    "name": "The waiting bank",
+    "new_shared_route": true,
+    "new_risk": [
+      "wind"
+    ],
+    "steps": 11,
+    "intent": "The bridge operator follows only after the roller lands; the upper exit then reverses the boot wearer."
+  },
+  {
+    "room": 12,
+    "name": "The amber gate",
+    "new_shared_route": false,
+    "new_risk": [
+      "acorn"
+    ],
+    "steps": 12,
+    "intent": "A vine gate seals a roofed alcove: someone must stay outside on the switch."
+  },
+  {
+    "room": 13,
+    "name": "Light feet, warm welcome",
+    "new_shared_route": true,
+    "new_risk": [
+      "wind"
+    ],
+    "steps": 10,
+    "intent": "A weight-sensitive crossing opens a separate partner-powered route for the boots."
+  },
+  {
+    "room": 14,
+    "name": "Hold it from the far side",
+    "new_shared_route": false,
+    "new_risk": [
+      "crumble"
+    ],
+    "steps": 10,
+    "intent": "The holder must reach the far side first, by a route only a barefoot friend can use."
+  },
+  {
+    "room": 15,
+    "name": "Crate on a crate",
+    "new_shared_route": false,
+    "new_risk": [
+      "crate_summit_crumble"
+    ],
+    "steps": 9,
+    "intent": "Stacking: a friend up high sends the second crate down to make a taller step."
+  },
+  {
+    "room": 16,
+    "name": "The lake's upper secret",
+    "new_shared_route": true,
+    "new_risk": [
+      "acorn"
+    ],
+    "steps": 12,
+    "intent": "Water, a held bridge and a two-way upper handoff make both friends change jobs."
+  },
+  {
+    "room": 17,
+    "name": "Over the wall, up together",
+    "new_shared_route": true,
+    "new_risk": [],
+    "steps": 10,
+    "intent": "The thrown operator opens the wall, then becomes the climber for the return climb."
+  },
+  {
+    "room": 18,
+    "name": "Fetch the boots",
+    "new_shared_route": false,
+    "new_risk": [
+      "pod"
+    ],
+    "steps": 12,
+    "intent": "The bridge exists to carry the boots to the bank where they are needed."
+  },
+  {
+    "room": 19,
+    "name": "Two bridges up",
+    "new_shared_route": false,
+    "new_risk": [
+      "crumble"
+    ],
+    "steps": 15,
+    "intent": "Two held bridges joined by a leapfrog climb on the far tower."
+  },
+  {
+    "room": 20,
+    "name": "Bridges and vines",
+    "new_shared_route": false,
+    "new_risk": [
+      "crumble"
+    ],
+    "steps": 19,
+    "intent": "Lake, cap, bridge, leapfrog, vine alcove and a two-friend door: every chapter-two idea."
+  },
+  {
+    "room": 21,
+    "name": "The lift's other passenger",
+    "new_shared_route": true,
+    "new_risk": [
+      "wind"
+    ],
+    "steps": 13,
+    "intent": "The lift's operator changes floors; the roller crosses a light deck to collect the return seed."
+  },
+  {
+    "room": 22,
+    "name": "Gold springs",
+    "new_shared_route": false,
+    "new_risk": [
+      "acorn"
+    ],
+    "steps": 7,
+    "intent": "A spring reaches what no pass can: the springer must come back for the next job."
+  },
+  {
+    "room": 23,
+    "name": "The lift delivers a turn",
+    "new_shared_route": true,
+    "new_risk": [],
+    "steps": 10,
+    "intent": "A crate frees both friends to ride; the delivered boots change the final seed collector."
+  },
+  {
+    "room": 24,
+    "name": "Down to help, up together",
+    "new_shared_route": true,
+    "new_risk": [],
+    "steps": 13,
+    "intent": "A fast solo launch is only the opening move; reaching home needs three shared climbing turns."
+  },
+  {
+    "room": 25,
+    "name": "Blue at the middle stop",
+    "new_shared_route": true,
+    "new_risk": [
+      "wind",
+      "acorn"
+    ],
+    "steps": 15,
+    "intent": "A moving lift serves two landings; a changed path lets the climber deliver the boots above the bell operator."
+  },
+  {
+    "room": 26,
+    "name": "Catapult tower",
+    "new_shared_route": false,
+    "new_risk": [
+      "pod"
+    ],
+    "steps": 11,
+    "intent": "Throws in both directions: each friend launches the other once."
+  },
+  {
+    "room": 27,
+    "name": "Take my place at the wheel",
+    "new_shared_route": true,
+    "new_risk": [
+      "wind",
+      "acorn"
+    ],
+    "steps": 15,
+    "intent": "An operator handover in the middle of an unfinished crossing fixes the bridge from the opposite direction."
+  },
+  {
+    "room": 28,
+    "name": "A turn across the pond",
+    "new_shared_route": true,
+    "new_risk": [],
+    "steps": 12,
+    "intent": "The water-safe operator becomes the upper climber; the boots must return to the friend who cannot wade."
+  },
+  {
+    "room": 29,
+    "name": "Swap towers",
+    "new_shared_route": false,
+    "new_risk": [
+      "wind",
+      "pod"
+    ],
+    "steps": 9,
+    "intent": "Spring for the booted friend, cap for the barefoot one, a bridge to swap sides."
+  },
+  {
+    "room": 30,
+    "name": "The tall tower",
+    "new_shared_route": false,
+    "new_risk": [
+      "summit_finish"
+    ],
+    "steps": 21,
+    "intent": "A partner lift both ways, three leapfrog passes and a summit door."
+  },
+  {
+    "room": 31,
+    "name": "The flower's promise",
+    "new_shared_route": true,
+    "new_risk": [],
+    "steps": 11,
+    "intent": "A two-leg flower journey reaches a meeting ledge; the next climb reverses the travelers' roles."
+  },
+  {
+    "room": 32,
+    "name": "Catch my landing",
+    "new_shared_route": true,
+    "new_risk": [],
+    "steps": 9,
+    "intent": "The operator and traveler exchange jobs across two flower routes as the low floor floods."
+  },
+  {
+    "room": 33,
+    "name": "The ferry owes you a turn",
+    "new_shared_route": true,
+    "new_risk": [],
+    "steps": 11,
+    "intent": "The ferry operator is the next climber; returning the boots is necessary to rescue the passenger."
+  },
+  {
+    "room": 34,
+    "name": "Rising pond",
+    "new_shared_route": false,
+    "new_risk": [
+      "acorn",
+      "pod"
+    ],
+    "steps": 8,
+    "intent": "A race against water: do the slow part first, take the drop seed last."
+  },
+  {
+    "room": 35,
+    "name": "Between the hedges",
+    "new_shared_route": false,
+    "new_risk": [
+      "wind",
+      "acorn"
+    ],
+    "steps": 10,
+    "intent": "Timed hedges make the meeting point a place you must reach on time."
+  },
+  {
+    "room": 36,
+    "name": "Ring the bell",
+    "new_shared_route": false,
+    "new_risk": [
+      "pod"
+    ],
+    "steps": 12,
+    "intent": "Blossom platforms come and go: ring only when your friend stands on solid stone."
+  },
+  {
+    "room": 37,
+    "name": "The return bloom",
+    "new_shared_route": true,
+    "new_risk": [
+      "wind"
+    ],
+    "steps": 18,
+    "intent": "The lift delivery ends on the wrong side; a reversible flower reunites the pair before a barefoot cap escape."
+  },
+  {
+    "room": 38,
+    "name": "Bell tower flood",
+    "new_shared_route": false,
+    "new_risk": [
+      "pod",
+      "crumble"
+    ],
+    "steps": 12,
+    "intent": "A climb against rising water where the path changes colour halfway."
+  },
+  {
+    "room": 39,
+    "name": "Sky ferry",
+    "new_shared_route": false,
+    "new_risk": [
+      "acorn"
+    ],
+    "steps": 10,
+    "intent": "Spring, flower and a high ferry; the lake below decides who can walk where."
+  },
+  {
+    "room": 40,
+    "name": "The wind garden",
+    "new_shared_route": false,
+    "new_risk": [
+      "acorn"
+    ],
+    "steps": 11,
+    "intent": "Ferry, a powered flower with two leaves and a timed hedge."
+  },
+  {
+    "room": 41,
+    "name": "Crumbling stair",
+    "new_shared_route": false,
+    "new_risk": [
+      "pod"
+    ],
+    "steps": 10,
+    "intent": "Crumbling stones punish hesitation; the seesaw handles the friend who can't climb."
+  },
+  {
+    "room": 42,
+    "name": "The brave way under",
+    "new_shared_route": true,
+    "new_risk": [],
+    "steps": 11,
+    "intent": "A safe high roller route and an exposed booted route converge for a two-floor leapfrog escape."
+  },
+  {
+    "room": 43,
+    "name": "Acorn bridge",
+    "new_shared_route": false,
+    "new_risk": [
+      "wind",
+      "acorn"
+    ],
+    "steps": 8,
+    "intent": "A held bridge with a timing test for whoever walks it."
+  },
+  {
+    "room": 44,
+    "name": "Too heavy for the twig",
+    "new_shared_route": false,
+    "new_risk": [
+      "wind"
+    ],
+    "steps": 7,
+    "intent": "The boots are heavy: they cross the gap by air, the barefoot friend by twig."
+  },
+  {
+    "room": 45,
+    "name": "Flood in the roots",
+    "new_shared_route": false,
+    "new_risk": [
+      "wind",
+      "acorn"
+    ],
+    "steps": 8,
+    "intent": "Do the climbing before the water: the last seed starts the race."
+  },
+  {
+    "room": 46,
+    "name": "Bell in the lake",
+    "new_shared_route": false,
+    "new_risk": [
+      "pod"
+    ],
+    "steps": 7,
+    "intent": "One friend changes the path, the other walks it: ring only when your friend is safe."
+  },
+  {
+    "room": 47,
+    "name": "One crate, two rescues",
+    "new_shared_route": true,
+    "new_risk": [
+      "wind"
+    ],
+    "steps": 14,
+    "intent": "A falling crate becomes the boot wearer's missing step before two reciprocal climbing turns."
+  },
+  {
+    "room": 48,
+    "name": "Lift under the acorns",
+    "new_shared_route": false,
+    "new_risk": [
+      "upper_seed_window"
+    ],
+    "steps": 11,
+    "intent": "Timing twice over: board the moving lift, then cross the acorn's column."
+  },
+  {
+    "room": 49,
+    "name": "Stack before the flood",
+    "new_shared_route": false,
+    "new_risk": [
+      "prepared_escape_race"
+    ],
+    "steps": 8,
+    "intent": "Prepare the escape, then trigger the danger."
+  },
+  {
+    "room": 50,
+    "name": "The wild gate",
+    "new_shared_route": false,
+    "new_risk": [
+      "precise_split_switches"
+    ],
+    "steps": 13,
+    "intent": "A crate is the third pair of hands: it holds a door switch so both friends can work."
+  },
+  {
+    "room": 51,
+    "name": "Night blossoms",
+    "new_shared_route": false,
+    "new_risk": [
+      "wind",
+      "acorn"
+    ],
+    "steps": 9,
+    "intent": "Ring at the right moments: one bell drives both friends' paths."
+  },
+  {
+    "room": 52,
+    "name": "Fling to the bell",
+    "new_shared_route": false,
+    "new_risk": [
+      "wind"
+    ],
+    "steps": 10,
+    "intent": "A throw can press a button: Coral lands on the bell and changes Mint's path."
+  },
+  {
+    "room": 53,
+    "name": "The seed that wakes the pond",
+    "new_shared_route": true,
+    "new_risk": [
+      "wind",
+      "acorn"
+    ],
+    "steps": 12,
+    "intent": "A water race joins split routes at one boot exchange and a teammate-powered final flower."
+  },
+  {
+    "room": 54,
+    "name": "Lift and bell",
+    "new_shared_route": false,
+    "new_risk": [
+      "pod"
+    ],
+    "steps": 13,
+    "intent": "A lift, a bell and two walkways: every step needs the other friend in place."
+  },
+  {
+    "room": 55,
+    "name": "Ring, drop, trade",
+    "new_shared_route": true,
+    "new_risk": [],
+    "steps": 15,
+    "intent": "The bell rearranges a weight puzzle; the escape requires three successive boot exchanges."
+  },
+  {
+    "room": 56,
+    "name": "The bell above the clouds",
+    "new_shared_route": true,
+    "new_risk": [
+      "acorn",
+      "wind"
+    ],
+    "steps": 12,
+    "intent": "The springer opens the roller's approach, then the two friends exchange roles for an upper escape."
+  },
+  {
+    "room": 57,
+    "name": "The landing you saved",
+    "new_shared_route": true,
+    "new_risk": [],
+    "steps": 13,
+    "intent": "Crate, lift and seesaw become a reciprocal rescue at a two-friend summit."
+  },
+  {
+    "room": 58,
+    "name": "Bell ladder",
+    "new_shared_route": false,
+    "new_risk": [
+      "pod",
+      "crumble"
+    ],
+    "steps": 12,
+    "intent": "Coordination: the climber calls, the ringer answers."
+  },
+  {
+    "room": 59,
+    "name": "Two crates, two switches",
+    "new_shared_route": false,
+    "new_risk": [
+      "last_crate_water_race"
+    ],
+    "steps": 9,
+    "intent": "Crates hold both switches, so both friends are free to come home."
+  },
+  {
+    "room": 60,
+    "name": "The garden answers",
+    "new_shared_route": true,
+    "new_risk": [
+      "acorn",
+      "wind"
+    ],
+    "steps": 18,
+    "intent": "A launch, crate, colour change and rising water culminate in a last mutual boot handoff."
+  }
+]

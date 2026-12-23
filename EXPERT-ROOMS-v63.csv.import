@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cx1xyyyd757e4"
+
+[deps]
+
+files=["res://EXPERT-ROOMS-v63.Title.translation", "res://EXPERT-ROOMS-v63.Cooperation idea.translation", "res://EXPERT-ROOMS-v63.Input jobs.translation", "res://EXPERT-ROOMS-v63.Boot handoffs.translation", "res://EXPERT-ROOMS-v63.Vertical profile.translation"]
+
+source_file="res://EXPERT-ROOMS-v63.csv"
+dest_files=["res://EXPERT-ROOMS-v63.Title.translation", "res://EXPERT-ROOMS-v63.Cooperation idea.translation", "res://EXPERT-ROOMS-v63.Input jobs.translation", "res://EXPERT-ROOMS-v63.Boot handoffs.translation", "res://EXPERT-ROOMS-v63.Vertical profile.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

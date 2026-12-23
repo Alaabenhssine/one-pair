@@ -1,0 +1,15 @@
+{
+  "generator": "Built-in image_gen",
+  "date": "2026-10-25",
+  "purpose": "v0.4 open-eyed Coral standing expression; only a registered mouth patch is used in the game.",
+  "references": [
+    "characters-v3.png",
+    "../screens/07-after-pass.png"
+  ],
+  "assets": [
+    {
+      "asset": "characters-v4-alert.png",
+      "prompt": "Use case: precise-object-edit / identity-preserve. Edit target: input 1 is the six-piece transparent character sprite atlas. Input 2 is the client's original after-pass game screen, a facial-expression reference ONLY. Keep the entire 1536x1024 atlas layout, all six silhouettes, cell positions, sizes, alpha edges, colors, clay surface lighting, hands, freckles and boots EXACTLY aligned with input 1. Change ONLY the mouth of the TOP MIDDLE Coral standing character: it must be the small happy open smile seen on Coral wearing boots in input 2, with softly raised corners, dark mouth cavity and a small pink tongue. Keep Coral's large OPEN eyes looking right and gently concerned raised-inner eyebrows. The emotion is relieved and alert, exactly like the game screen; no shut eyes or laughing face. Preserve the top-middle facial landmarks in the same pixel positions. Do not alter the other five cells at all. Keep the genuinely transparent background, no scenery, text, labels, checkerboard or cast shadow. This sheet will be used as an exactly registered facial patch over the existing atlas, so pixel alignment and identity preservation are essential."
+    }
+  ]
+}

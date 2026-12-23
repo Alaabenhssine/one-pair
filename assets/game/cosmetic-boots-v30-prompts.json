@@ -1,0 +1,8 @@
+{
+  "tool": "Built-in image generation",
+  "date": "2026-11-05",
+  "asset": "cosmetic-boots-v30.png",
+  "reference": "cosmetic-boots-v1.png",
+  "transparent_background": true,
+  "prompt": "Use case: stylized-concept. Asset type: production game cosmetic BOOT SPRITE ATLAS, true transparent background. Reference image is the existing ONE PAIR boot atlas for silhouette, perspective, scale and friendly sculpted materials. Create a sibling atlas with exactly six isolated boots in a regular THREE COLUMNS by TWO ROWS grid. Each boot faces right, same squat ankle-boot silhouette with broad rounded toe, small open cuff, thick comfortable sole. Both rows repeat each column's design with a slightly different matching foot perspective like the reference. Column 1: Honeybee boots, warm honey yellow with dark caramel narrow stripes and a tiny embossed bee on outer side. Column 2: Strawberry boots, coral red with small cream seed dots and a moss green cuff. Column 3: Moonflower boots, dusty midnight lavender, small warm ivory crescent and scattered tiny stars. Charming clay/soft textured rubber, beautifully sculpted rounded volumes, soft upper-left lighting, subtle material grain, cohesive with a cozy woodland mobile puzzle game. No background, no colored halos, no floor, no cast ground shadow, no labels/text, no characters, no other objects. All six boots wholly inside their grid cell with generous transparent gaps, equal visual scale, soles horizontal, no touching or overlap. Aim 1536x1024 landscape atlas. Keep the reference's proportions and professionally rendered 3D details."
+}

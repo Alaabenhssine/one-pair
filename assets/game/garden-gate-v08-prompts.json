@@ -1,0 +1,9 @@
+{
+  "mode": "image generation with supplied room as a style reference",
+  "tool": "built-in image_gen",
+  "reference": "room-04.png",
+  "output": "garden-gate-v08.png",
+  "transparent_background": true,
+  "prompt": "Use case: stylized-concept. Create ONE transparent isolated game obstacle sprite: a tall narrow closed wooden garden gate with two slim rounded posts, three plump wooden vertical pales, one crossbar, and a few mint-green clay leaves growing at the top. Input image is a STYLE REFERENCE ONLY: match its handmade soft clay material, warm cream/oak wood, softly lit edges, subtle surface texture, forest-green leaves, gentle 3D highlights. The gate is a side-view 2D platform-puzzle obstacle; camera faces it straight on, orthographic, no perspective tilt. Its silhouette should be roughly 1 unit wide and 3 units tall. Full isolated gate centered, generous empty transparent margins on every side. Flat base at one shared baseline, no surrounding ground, no doorframe arch, no scenery, no people or characters, no signs, no text, no shadow outside the object. Separate alpha transparency all around the gate. Production-quality cutout, clean continuous edges, keep the closed panel clear so it can be vertically retracted in the game.",
+  "postprocessing": "Original transparent image preserved. The renderer selects its source region at runtime."
+}

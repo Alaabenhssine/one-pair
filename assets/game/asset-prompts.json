@@ -1,0 +1,52 @@
+{
+  "generator": "Built-in image_gen",
+  "date": "2026-10-23",
+  "purpose": "Derived animation pieces and clean gameplay backgrounds; original client screens retained.",
+  "assets": [
+    {
+      "asset": "room-01.png",
+      "reference": "../screens/05-first-steps.png",
+      "prompt": "Use case: precise-object-edit. Edit target: this exact ONE PAIR portrait mobile game screen. Remove Mint with BOTH worn boots, Coral ball, their ground shadows and motion marks, and the Personal space speech bubble from the central play area. Inpaint revealed scenery naturally. Do NOT remove the small Mint portrait or small boots icon in bottom HUD. Do not change ANY text, controls, header, layout, background colors, geometry, lighting, texture, button, footer or spacing outside these precisely specified removals. This is a clean static game background plate; moving characters will be drawn separately. Preserve source composition and portrait proportions. Return one full screen only."
+    },
+    {
+      "asset": "room-02.png",
+      "reference": "../screens/08-blocked-pass.png",
+      "prompt": "Use case: precise-object-edit. Edit target: this exact ONE PAIR portrait mobile game screen. Remove Mint with BOTH worn boots, Coral ball, the Great hat speech bubble, exclamation marks and the dashed headroom bracket from the central play area. Preserve the cream arch and slope exactly. Inpaint revealed scenery naturally. Do NOT remove the small Mint portrait or small boots icon in bottom HUD. Do not change ANY text, controls, header, layout, background colors, geometry, lighting, texture, button, footer or spacing outside these precisely specified removals. This is a clean static game background plate; moving characters will be drawn separately. Preserve source composition and portrait proportions. Return one full screen only."
+    },
+    {
+      "asset": "room-04.png",
+      "reference": "../screens/09-parking-cradle.png",
+      "prompt": "Use case: precise-object-edit. Edit target: this exact ONE PAIR portrait mobile game screen. Remove Mint with BOTH worn boots, Coral ball, their motion accents and the Luxury parking speech bubble from the central play area. Preserve the shallow cradle and floor exactly. Inpaint revealed scenery naturally. Do NOT remove the small Mint portrait or small boots icon in bottom HUD. Do not change ANY text, controls, header, layout, background colors, geometry, lighting, texture, button, footer or spacing outside these precisely specified removals. This is a clean static game background plate; moving characters will be drawn separately. Preserve source composition and portrait proportions. Return one full screen only."
+    },
+    {
+      "asset": "room-05.png",
+      "reference": "../screens/10-timed-pass.png",
+      "prompt": "Use case: precise-object-edit. Edit target: this exact ONE PAIR portrait mobile game screen. Remove Mint with BOTH worn boots, Coral ball, their motion accents and the Brakes please speech bubble from the central play area. Preserve the arch, slope and shallow floor dip exactly. Inpaint revealed scenery naturally. Do NOT remove the small Mint portrait or small boots icon in bottom HUD. Do not change ANY text, controls, header, layout, background colors, geometry, lighting, texture, button, footer or spacing outside these precisely specified removals. This is a clean static game background plate; moving characters will be drawn separately. Preserve source composition and portrait proportions. Return one full screen only."
+    },
+    {
+      "asset": "room-06.png",
+      "reference": "../screens/11-two-switch-gate.png",
+      "prompt": "Use case: precise-object-edit. Edit target: this exact ONE PAIR portrait mobile game screen. Remove Mint with BOTH worn boots and Coral ball and their motion accents from the central play area. Preserve the two pressure switches and the open gate frame, including the OPEN sign, exactly. Inpaint revealed scenery naturally. Do NOT remove the small Mint portrait or small boots icon in bottom HUD. Do not change ANY text, controls, header, layout, background colors, geometry, lighting, texture, button, footer or spacing outside these precisely specified removals. This is a clean static game background plate; moving characters will be drawn separately. Preserve source composition and portrait proportions. Return one full screen only."
+    },
+    {
+      "asset": "room-07.png",
+      "reference": "../screens/12-fewer-handoffs.png",
+      "prompt": "Use case: precise-object-edit. Edit target: this exact ONE PAIR portrait mobile game screen. Remove Mint with BOTH worn boots and Coral ball from the upper-left part of the central play area. Preserve both the short upper route and scenic lower route geometry and signs exactly. Inpaint revealed scenery naturally. Do NOT remove the small Mint portrait or small boots icon in bottom HUD. Do not change ANY text, controls, header, layout, background colors, geometry, lighting, texture, button, footer or spacing outside these precisely specified removals. This is a clean static game background plate; moving characters will be drawn separately. Preserve source composition and portrait proportions. Return one full screen only."
+    },
+    {
+      "asset": "room-08.png",
+      "reference": "../screens/13-together-home.png",
+      "prompt": "Use case: precise-object-edit. Edit target: this exact ONE PAIR portrait mobile game screen. Remove Mint with BOTH worn boots and Coral ball from the central play area. Also remove ONLY the green two-leaf gate doors and their CLOSED sign between the two cream pillars, revealing matching background plants and unobstructed floor inside the gate opening. Preserve the gate pillars, the two pressure switches, arch, slope, and the separate HOME doorway on far right exactly. Inpaint revealed scenery naturally. Do NOT remove the small Mint portrait or small boots icon in bottom HUD. Do not change ANY text, controls, header, layout, background colors, geometry, lighting, texture, button, footer or spacing outside these precisely specified removals. This is a clean static game background plate; moving characters will be drawn separately. Preserve source composition and portrait proportions. Return one full screen only."
+    },
+    {
+      "asset": "room-03.png",
+      "reference": "../screens/06-before-pass.png",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied exact ONE PAIR Room 03 phone screen. Produce an otherwise identical image at the same portrait proportions. Remove ONLY both gameplay characters in the central play area: Mint and both worn yellow boots on left slope (roughly x130-345,y730-1015), and the Coral ball plus its tiny movement marks on the right (roughly x607-797,y952-1084). Inpaint the revealed hill scenery and cream slope/floor naturally. Do NOT remove the small Mint portrait or small pair-of-boots icon in the bottom HUD card. Do not change ANY text, HUD, controls, composition, colors, sky, doorway, terrain, cream arch, camera, lighting, texture, header, spacing, button or footer. Keep exact landscape geometry. This is a clean static background plate for the playable game: characters will be drawn separately in code. Return the single full portrait screen, no framing."
+    },
+    {
+      "asset": "characters.png",
+      "reference": "../screens/39-character-direction.png",
+      "prompt": "Use case: stylized-concept. Asset type: production transparent 2D game sprite atlas, ONE PAIR. Reference image is the client's exact character identity and clay material guide. Create a single wide 1536x1024 transparent PNG sprite atlas in a strict 3-column by 2-row grid of six equal 512x512 cells. No borders, labels, letters, background, ground shadows, panels, scenery, or extra items. Each isolated piece fully contained within its own cell, at least 48 pixels transparent margin; exact grid alignment is essential for game slicing. TOP LEFT cell: Mint's full pear-shaped mint body including curled tuft, tiny arms and happy eyes, upright neutral pose facing slightly right, NO boots, NO legs, clean rounded underside. TOP CENTER cell: Coral's full round coral body with three dark freckles each cheek and tiny arms, upright happy expressive neutral pose slightly right, NO boots, NO legs. TOP RIGHT cell: one isolated glossy butter-yellow Wellington boot in side three-quarter view with toe facing right, ankle opening visible, flat sole horizontal. BOTTOM LEFT cell: Mint transformed into a compact spherical rolling ball, same face and mint texture, tiny curled tuft, arms tucked, NO boots/legs. BOTTOM CENTER cell: Coral compact spherical rolling ball with freckles and skeptical eyes, tiny tucked arms, NO boots/legs. BOTTOM RIGHT cell: a second view of ONE yellow Wellington boot, slightly turned toward camera, toe facing right, flat sole horizontal. Match the supplied art as closely as possible: sculpted soft tactile clay, subtle textured surface, cream studio light from upper left, exact mint #83C5B3 / coral #EB9987 / golden boots #F3C849 identities, recognizable huge expressive eyes and comic charm. Do not redraw as vector or flat cartoon. These are isolated animation rig pieces, not a mockup. Actual transparent alpha background everywhere outside pieces."
+    }
+  ]
+}

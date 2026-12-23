@@ -1,0 +1,24 @@
+{
+  "boots": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "assets/game/characters-v3.png",
+      "work/design-review/screens-21-30.jpg"
+    ],
+    "prompt": "Use case: precise-object-edit. Asset type: transparent cosmetic boot atlas for ONE PAIR mobile game. Image 1 is the exact boot shape, rubber material and camera-angle reference: use the isolated rightmost yellow boots, remove all characters. Image 2 is style reference for Raincloud, Confetti, Garden party boot patterns in wardrobe. Create ONLY SIX isolated single boots on transparent alpha, no background, shadows, characters, text, props. Landscape 1536x1024 atlas in a precise 3 columns by 2 rows grid, one single boot fully inside each 512x512 cell with 60px transparent padding. All boots toe pointing right, same exact shape and scale. Top row uses image1 upper boot angle, bottom row image1 lower boot angle. Column1: Raincloud soft blue rubber with white cloud prints. Column2: Confetti warm cream rubber with small multicolored sprinkles. Column3: Garden party sage green rubber with white daisies and yellow centers. Match image1 boot shaft proportions, rounded toe, sole and highlights closely. Each boot is centered horizontally in cell with sole at cell y450. Keep transparent margins, do not let boots overlap or touch cells."
+  },
+  "wardrobe": {
+    "transparent_background": false,
+    "referenced_image_paths": [
+      "assets/screens/25-wardrobe.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Edit target: the attached ONE PAIR wardrobe screen. Preserve the full portrait screen, its typography, cards, tabs, wallet, lighting, colors and original layout exactly. In ONLY the large upper wardrobe-room illustration, remove Mint, Coral, their worn yellow boots, their shadows, and Mint's reflection from the mirror. Reconstruct the empty cozy room and flat oval woven floor rug behind them, keeping the mirror, cabinet, window, clothes rack and plants exactly. Do not remove boots from shop product cards. Keep ALL interface text and product cards unchanged. Output the same full portrait composition and aspect ratio as input. This is a clean scene plate to animate the characters over."
+  },
+  "scarf": {
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "work/design-review/screens-21-30.jpg"
+    ],
+    "prompt": "Use case: background-extraction / precise-object-edit. Asset type: single transparent sprite overlay, Coral's tiny scarf from the ONE PAIR reference, especially bundle screen28 and confirmation29 in this contact sheet. Extract/recreate ONLY the dark forest-green knitted scarf that Coral wears, no character, no eyes, no skin, no scene, no shadows outside the accessory. Front-facing horizontal curved knitted band wrapping a round body's lower front, wide shallow smiling curve, soft tactile chunky knit, one small knot near the viewer's RIGHT with a short hanging tail and three little fringes. Precisely match the scarf color and cozy yarn texture in the reference. The band should be about 4 times as wide as tall, with tail below the RIGHT end. Single centered sprite, fully isolated on genuine transparent alpha with 100px margin, 1024x1024 square. No folded pile, no second scarf, no collar hole seen from above, no text."
+  }
+}

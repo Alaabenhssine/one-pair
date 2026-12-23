@@ -1,0 +1,858 @@
+{
+  "version": "0.67.0",
+  "version_code": 78,
+  "apk": "One-Pair-Android-v0.67.0.apk",
+  "bytes": 87123683,
+  "sha256": "e1e9833971100c2d529c3cc2b66b63dc62302b394ca28a6916d998d3d797d7df",
+  "rooms": 120,
+  "rebuilt_expert_rooms": 110,
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ],
+  "certificate": "07306a09026586672d467369b8c22ece9af65192c000a88101198d9ec409dee6",
+  "signature_v2_v3_verified": true,
+  "zip_integrity_verified": true,
+  "providers_verified": true,
+  "native_release_libraries_verified": true,
+  "arm64_elf_alignment_16k_verified": true,
+  "armv7_elf_alignment_4k_verified": true,
+  "preview_payloads_verified": 120,
+  "development_files_excluded": true,
+  "online_protocol": 16,
+  "android_device_tested": false,
+  "resource_verification_platform": "Windows Godot using the exact exported APK assets; not Android device execution",
+  "signing_note": "Existing local testing certificate retained for installation updates.",
+  "recorded_utc": "2026-11-23T11:24:29.3151857Z",
+  "zip_alignment_16k_verified": true,
+  "source_campaign": {
+    "passed": 120,
+    "total": 120,
+    "method": "Automated cooperative inputs, including responses to actual boot requests",
+    "results": [
+      {
+        "passed": true,
+        "phase": 5,
+        "room": 1,
+        "seconds": 7.2
+      },
+      {
+        "passed": true,
+        "phase": 6,
+        "room": 2,
+        "seconds": 10.2
+      },
+      {
+        "passed": true,
+        "phase": 8,
+        "room": 3,
+        "seconds": 11.8
+      },
+      {
+        "passed": true,
+        "phase": 8,
+        "room": 4,
+        "seconds": 12.6
+      },
+      {
+        "passed": true,
+        "phase": 8,
+        "room": 5,
+        "seconds": 12.5
+      },
+      {
+        "passed": true,
+        "phase": 15,
+        "room": 6,
+        "seconds": 12.7
+      },
+      {
+        "passed": true,
+        "phase": 12,
+        "room": 7,
+        "seconds": 16.5
+      },
+      {
+        "passed": true,
+        "phase": 14,
+        "room": 8,
+        "seconds": 12.9
+      },
+      {
+        "passed": true,
+        "phase": 8,
+        "room": 9,
+        "seconds": 13.5
+      },
+      {
+        "passed": true,
+        "phase": 12,
+        "room": 10,
+        "seconds": 14.8
+      },
+      {
+        "passed": true,
+        "phase": 23,
+        "room": 11,
+        "seconds": 23.4
+      },
+      {
+        "passed": true,
+        "phase": 26,
+        "room": 12,
+        "seconds": 29.2
+      },
+      {
+        "passed": true,
+        "phase": 22,
+        "room": 13,
+        "seconds": 19.7
+      },
+      {
+        "passed": true,
+        "phase": 26,
+        "room": 14,
+        "seconds": 23.0
+      },
+      {
+        "passed": true,
+        "phase": 24,
+        "room": 15,
+        "seconds": 25.1
+      },
+      {
+        "passed": true,
+        "phase": 22,
+        "room": 16,
+        "seconds": 23.0
+      },
+      {
+        "passed": true,
+        "phase": 27,
+        "room": 17,
+        "seconds": 27.4
+      },
+      {
+        "passed": true,
+        "phase": 40,
+        "room": 18,
+        "seconds": 44.2
+      },
+      {
+        "passed": true,
+        "phase": 31,
+        "room": 19,
+        "seconds": 40.7
+      },
+      {
+        "passed": true,
+        "phase": 32,
+        "room": 20,
+        "seconds": 31.8
+      },
+      {
+        "passed": true,
+        "phase": 39,
+        "room": 21,
+        "seconds": 40.3
+      },
+      {
+        "passed": true,
+        "phase": 27,
+        "room": 22,
+        "seconds": 28.9
+      },
+      {
+        "passed": true,
+        "phase": 31,
+        "room": 23,
+        "seconds": 35.8
+      },
+      {
+        "passed": true,
+        "phase": 29,
+        "room": 24,
+        "seconds": 29.1
+      },
+      {
+        "passed": true,
+        "phase": 34,
+        "room": 25,
+        "seconds": 36.9
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 26,
+        "seconds": 42.3
+      },
+      {
+        "passed": true,
+        "phase": 30,
+        "room": 27,
+        "seconds": 35.9
+      },
+      {
+        "passed": true,
+        "phase": 32,
+        "room": 28,
+        "seconds": 35.3
+      },
+      {
+        "passed": true,
+        "phase": 32,
+        "room": 29,
+        "seconds": 38.9
+      },
+      {
+        "passed": true,
+        "phase": 34,
+        "room": 30,
+        "seconds": 35.5
+      },
+      {
+        "passed": true,
+        "phase": 29,
+        "room": 31,
+        "seconds": 33.3
+      },
+      {
+        "passed": true,
+        "phase": 42,
+        "room": 32,
+        "seconds": 36.9
+      },
+      {
+        "passed": true,
+        "phase": 31,
+        "room": 33,
+        "seconds": 34.5
+      },
+      {
+        "passed": true,
+        "phase": 40,
+        "room": 34,
+        "seconds": 31.1
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 35,
+        "seconds": 32.2
+      },
+      {
+        "passed": true,
+        "phase": 26,
+        "room": 36,
+        "seconds": 30.7
+      },
+      {
+        "passed": true,
+        "phase": 34,
+        "room": 37,
+        "seconds": 40.1
+      },
+      {
+        "passed": true,
+        "phase": 32,
+        "room": 38,
+        "seconds": 36.8
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 39,
+        "seconds": 40.6
+      },
+      {
+        "passed": true,
+        "phase": 38,
+        "room": 40,
+        "seconds": 35.8
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 41,
+        "seconds": 40.3
+      },
+      {
+        "passed": true,
+        "phase": 30,
+        "room": 42,
+        "seconds": 39.5
+      },
+      {
+        "passed": true,
+        "phase": 31,
+        "room": 43,
+        "seconds": 32.7
+      },
+      {
+        "passed": true,
+        "phase": 36,
+        "room": 44,
+        "seconds": 42.8
+      },
+      {
+        "passed": true,
+        "phase": 39,
+        "room": 45,
+        "seconds": 34.3
+      },
+      {
+        "passed": true,
+        "phase": 30,
+        "room": 46,
+        "seconds": 42.6
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 47,
+        "seconds": 28.3
+      },
+      {
+        "passed": true,
+        "phase": 32,
+        "room": 48,
+        "seconds": 35.7
+      },
+      {
+        "passed": true,
+        "phase": 29,
+        "room": 49,
+        "seconds": 40.2
+      },
+      {
+        "passed": true,
+        "phase": 37,
+        "room": 50,
+        "seconds": 31.5
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 51,
+        "seconds": 28.6
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 52,
+        "seconds": 42.9
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 53,
+        "seconds": 40.1
+      },
+      {
+        "passed": true,
+        "phase": 28,
+        "room": 54,
+        "seconds": 37.9
+      },
+      {
+        "passed": true,
+        "phase": 34,
+        "room": 55,
+        "seconds": 36.0
+      },
+      {
+        "passed": true,
+        "phase": 31,
+        "room": 56,
+        "seconds": 31.5
+      },
+      {
+        "passed": true,
+        "phase": 34,
+        "room": 57,
+        "seconds": 40.1
+      },
+      {
+        "passed": true,
+        "phase": 36,
+        "room": 58,
+        "seconds": 39.0
+      },
+      {
+        "passed": true,
+        "phase": 32,
+        "room": 59,
+        "seconds": 44.6
+      },
+      {
+        "passed": true,
+        "phase": 41,
+        "room": 60,
+        "seconds": 37.0
+      },
+      {
+        "passed": true,
+        "phase": 29,
+        "room": 61,
+        "seconds": 32.8
+      },
+      {
+        "passed": true,
+        "phase": 31,
+        "room": 62,
+        "seconds": 28.3
+      },
+      {
+        "passed": true,
+        "phase": 29,
+        "room": 63,
+        "seconds": 31.8
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 64,
+        "seconds": 41.7
+      },
+      {
+        "passed": true,
+        "phase": 42,
+        "room": 65,
+        "seconds": 37.4
+      },
+      {
+        "passed": true,
+        "phase": 32,
+        "room": 66,
+        "seconds": 39.4
+      },
+      {
+        "passed": true,
+        "phase": 40,
+        "room": 67,
+        "seconds": 42.7
+      },
+      {
+        "passed": true,
+        "phase": 35,
+        "room": 68,
+        "seconds": 40.8
+      },
+      {
+        "passed": true,
+        "phase": 29,
+        "room": 69,
+        "seconds": 38.8
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 70,
+        "seconds": 31.6
+      },
+      {
+        "passed": true,
+        "phase": 29,
+        "room": 71,
+        "seconds": 40.6
+      },
+      {
+        "passed": true,
+        "phase": 28,
+        "room": 72,
+        "seconds": 26.0
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 73,
+        "seconds": 41.9
+      },
+      {
+        "passed": true,
+        "phase": 40,
+        "room": 74,
+        "seconds": 44.6
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 75,
+        "seconds": 30.1
+      },
+      {
+        "passed": true,
+        "phase": 38,
+        "room": 76,
+        "seconds": 37.6
+      },
+      {
+        "passed": true,
+        "phase": 31,
+        "room": 77,
+        "seconds": 40.9
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 78,
+        "seconds": 38.9
+      },
+      {
+        "passed": true,
+        "phase": 28,
+        "room": 79,
+        "seconds": 25.9
+      },
+      {
+        "passed": true,
+        "phase": 32,
+        "room": 80,
+        "seconds": 33.9
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 81,
+        "seconds": 29.0
+      },
+      {
+        "passed": true,
+        "phase": 32,
+        "room": 82,
+        "seconds": 37.2
+      },
+      {
+        "passed": true,
+        "phase": 36,
+        "room": 83,
+        "seconds": 41.4
+      },
+      {
+        "passed": true,
+        "phase": 34,
+        "room": 84,
+        "seconds": 46.6
+      },
+      {
+        "passed": true,
+        "phase": 34,
+        "room": 85,
+        "seconds": 33.5
+      },
+      {
+        "passed": true,
+        "phase": 28,
+        "room": 86,
+        "seconds": 35.3
+      },
+      {
+        "passed": true,
+        "phase": 35,
+        "room": 87,
+        "seconds": 39.8
+      },
+      {
+        "passed": true,
+        "phase": 39,
+        "room": 88,
+        "seconds": 37.1
+      },
+      {
+        "passed": true,
+        "phase": 35,
+        "room": 89,
+        "seconds": 34.7
+      },
+      {
+        "passed": true,
+        "phase": 34,
+        "room": 90,
+        "seconds": 34.6
+      },
+      {
+        "passed": true,
+        "phase": 30,
+        "room": 91,
+        "seconds": 28.0
+      },
+      {
+        "passed": true,
+        "phase": 43,
+        "room": 92,
+        "seconds": 37.2
+      },
+      {
+        "passed": true,
+        "phase": 34,
+        "room": 93,
+        "seconds": 39.2
+      },
+      {
+        "passed": true,
+        "phase": 31,
+        "room": 94,
+        "seconds": 27.1
+      },
+      {
+        "passed": true,
+        "phase": 35,
+        "room": 95,
+        "seconds": 29.4
+      },
+      {
+        "passed": true,
+        "phase": 32,
+        "room": 96,
+        "seconds": 29.3
+      },
+      {
+        "passed": true,
+        "phase": 40,
+        "room": 97,
+        "seconds": 35.9
+      },
+      {
+        "passed": true,
+        "phase": 32,
+        "room": 98,
+        "seconds": 40.7
+      },
+      {
+        "passed": true,
+        "phase": 29,
+        "room": 99,
+        "seconds": 25.9
+      },
+      {
+        "passed": true,
+        "phase": 35,
+        "room": 100,
+        "seconds": 32.3
+      },
+      {
+        "passed": true,
+        "phase": 36,
+        "room": 101,
+        "seconds": 33.5
+      },
+      {
+        "passed": true,
+        "phase": 35,
+        "room": 102,
+        "seconds": 40.4
+      },
+      {
+        "passed": true,
+        "phase": 34,
+        "room": 103,
+        "seconds": 41.3
+      },
+      {
+        "passed": true,
+        "phase": 32,
+        "room": 104,
+        "seconds": 33.2
+      },
+      {
+        "passed": true,
+        "phase": 34,
+        "room": 105,
+        "seconds": 34.5
+      },
+      {
+        "passed": true,
+        "phase": 39,
+        "room": 106,
+        "seconds": 42.2
+      },
+      {
+        "passed": true,
+        "phase": 30,
+        "room": 107,
+        "seconds": 30.1
+      },
+      {
+        "passed": true,
+        "phase": 35,
+        "room": 108,
+        "seconds": 39.9
+      },
+      {
+        "passed": true,
+        "phase": 34,
+        "room": 109,
+        "seconds": 29.8
+      },
+      {
+        "passed": true,
+        "phase": 38,
+        "room": 110,
+        "seconds": 37.9
+      },
+      {
+        "passed": true,
+        "phase": 29,
+        "room": 111,
+        "seconds": 27.4
+      },
+      {
+        "passed": true,
+        "phase": 31,
+        "room": 112,
+        "seconds": 39.8
+      },
+      {
+        "passed": true,
+        "phase": 40,
+        "room": 113,
+        "seconds": 40.3
+      },
+      {
+        "passed": true,
+        "phase": 27,
+        "room": 114,
+        "seconds": 33.2
+      },
+      {
+        "passed": true,
+        "phase": 38,
+        "room": 115,
+        "seconds": 35.5
+      },
+      {
+        "passed": true,
+        "phase": 33,
+        "room": 116,
+        "seconds": 34.7
+      },
+      {
+        "passed": true,
+        "phase": 30,
+        "room": 117,
+        "seconds": 35.9
+      },
+      {
+        "passed": true,
+        "phase": 39,
+        "room": 118,
+        "seconds": 44.7
+      },
+      {
+        "passed": true,
+        "phase": 32,
+        "room": 119,
+        "seconds": 39.8
+      },
+      {
+        "passed": true,
+        "phase": 30,
+        "room": 120,
+        "seconds": 32.6
+      }
+    ]
+  },
+  "source_checks": {
+    "late_boot_recovery_suite": {
+      "passed": 12,
+      "total": 12,
+      "log": "work/apk67-late_boot_recovery_suite.log"
+    },
+    "companion_recovery_suite": {
+      "passed": 14,
+      "total": 14,
+      "log": "work/apk67-companion_recovery_suite.log"
+    },
+    "bot_cooperation_suite": {
+      "passed": 1270,
+      "total": 1270,
+      "log": "work/apk67-bot_cooperation_suite.log"
+    },
+    "bot_mode_suite": {
+      "passed": 12,
+      "total": 12,
+      "log": "work/apk67-bot_mode_suite.log"
+    },
+    "boot_motion_suite": {
+      "passed": 16,
+      "total": 16,
+      "log": "work/apk67-boot_motion_suite.log"
+    },
+    "team_chat_suite": {
+      "passed": 21,
+      "total": 21,
+      "log": "work/apk67-team_chat_suite.log"
+    },
+    "room_outcome_suite": {
+      "passed": 12,
+      "total": 12,
+      "log": "work/apk67-room_outcome_suite.log"
+    }
+  },
+  "apk_resource_checks": {
+    "final-landings": {
+      "passed": 102,
+      "total": 102,
+      "platform": "Windows Godot using exact APK resources",
+      "log": "work/android-v67/final-landings.log"
+    },
+    "room-replays": {
+      "passed": 13,
+      "total": 13,
+      "platform": "Windows Godot using exact APK resources",
+      "log": "work/android-v67/room-replays.log"
+    },
+    "cooperation": {
+      "passed": 1270,
+      "total": 1270,
+      "platform": "Windows Godot using exact APK resources",
+      "log": "work/android-v67/cooperation.log"
+    },
+    "late_boot_recovery_suite": {
+      "passed": 12,
+      "total": 12,
+      "platform": "Windows Godot using exact APK resources",
+      "log": "work/android-v67/late_boot_recovery_suite.log"
+    },
+    "companion_recovery_suite": {
+      "passed": 14,
+      "total": 14,
+      "platform": "Windows Godot using exact APK resources",
+      "log": "work/android-v67/companion_recovery_suite.log"
+    },
+    "boot_motion_suite": {
+      "passed": 16,
+      "total": 16,
+      "platform": "Windows Godot using exact APK resources",
+      "log": "work/android-v67/boot_motion_suite.log"
+    },
+    "team_chat_suite": {
+      "passed": 21,
+      "total": 21,
+      "platform": "Windows Godot using exact APK resources",
+      "log": "work/android-v67/team_chat_suite.log"
+    },
+    "room_outcome_suite": {
+      "passed": 12,
+      "total": 12,
+      "platform": "Windows Godot using exact APK resources",
+      "log": "work/android-v67/room_outcome_suite.log"
+    }
+  },
+  "packaging_note": "Native release export completed; Android provider repair succeeded on a separate rerun, followed by fresh signature, alignment and content checks.",
+  "manual_scope": "Recorded Room 12 deadlock reproduced on screen; the corrected climb and exchange were observed. A complete manual replay from the beginning was interrupted.",
+  "limits": [
+    "Automated tested routes and targeted recovery fixtures do not establish every possible player sequence",
+    "102 final-landing fixtures verify interrupted climbs and exchanges, not 102 complete manual room playthroughs",
+    "Android device execution and keyboard behavior were not verified on a phone",
+    "Real purchases, advertising and public rankings await Google Play setup and remain disabled"
+  ],
+  "online_relay_changed": false,
+  "source_hashes": {
+    "scripts/game.gd": "f804f59dccd51c665f4dd8f69dbc2d76441ac0eed4225d97fcaa37a63623a9c8",
+    "scripts/campaign_bot.gd": "f68733c76af7dfb02377fc472d64a048dff4585279b2de0f523ad87c1b720f76",
+    "scripts/campaign_navigator.gd": "8180c35a3e5675a4211e4b959a6f5c8164779b81ea7d8db555bd62d8665fa56f",
+    "scripts/companion_recovery.gd": "3b2b5a2434e8e8397964b6e98d0b4aa088184f348a2ab59917f57d946b6102c0",
+    "scripts/temple_hud.gd": "2728b1fc2a661d192f5496057d7df540738aea587bce899d0feed64208538a58"
+  }
+}

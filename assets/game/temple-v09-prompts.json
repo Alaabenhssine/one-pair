@@ -1,0 +1,23 @@
+{
+  "version": "0.9.0",
+  "assets": [
+    {
+      "asset": "assets/game/temple-background-v09.png",
+      "prompt": "Use case: stylized-concept. Asset: portrait background layer for a 2D mobile cooperative platform puzzle. Use the provided game image ONLY as a style reference. Match its soft handmade clay, sculpted rounded foliage, warm ivory limestone, mint and forest greens, golden soft daylight. Create a tall portrait view inside a magical open-air forest courtyard: ancient rounded stone arch ruins around the far outer sides, layers of muted mint forest, hanging leaves at the outer corners, faint sunbeams and a few tiny fireflies. The central 80% must be open, low-contrast, spacious and softly textured so multiple gameplay platforms and characters can be drawn clearly in front. No floor platforms across the middle. No characters, no doors, no gates, no floating objects, no interface, no buttons, no text, no logos, no border. Orthographic front-facing game scenery, not a perspective scene. Attractive subtle depth in the background only. Portrait ratio about 3:5, fully opaque background.",
+      "reference": "assets/game/room-07.png",
+      "mode": "Built-in image_gen tool; reference image edit; original PNG copied unchanged"
+    },
+    {
+      "asset": "assets/game/temple-platform-v09.png",
+      "prompt": "Use case: stylized-concept. Asset: ONE isolated horizontal platform sprite for a 2D mobile puzzle platformer, on fully transparent background. Use reference image for STYLE ONLY. A long, thick, rectangular slab of warm cream limestone made from six gently rounded handcrafted clay blocks joined together. Flat level walkable top, straight horizontal bottom, softly rounded outer corners. Front-facing orthographic 2D view, only a very thin top bevel visible, no side perspective. About 6 times as wide as tall. Subtle ivory stone grain, small dents, warm shaded underside, a thin soft green moss lip on only the far left and right edges; keep central top flat and clean. Full sprite visible, centered with generous transparent margins. No floor, no environment, no characters, no writing, no props, no external cast shadow. Match the friendly premium clay style of the supplied ONE PAIR screen. This is a reusable platform piece whose center section will repeat horizontally in game.",
+      "reference": "assets/game/room-07.png",
+      "mode": "Built-in image_gen tool; reference image edit; original PNG copied unchanged"
+    },
+    {
+      "asset": "assets/game/temple-door-v09.png",
+      "prompt": "Use case: stylized-concept. Asset: one transparent isolated HOME portal sprite for a 2D clay puzzle-platform game. Use the attached ONE PAIR image as style reference only. Recreate its welcoming rounded ivory limestone doorway with a green vertical-plank wooden door, round golden window with a crossbar, and small golden handle. A few tiny sculpted green leaves hug the outside base of the arch. Front-facing orthographic view, no perspective, full flat bottom at one baseline, soft handmade clay texture, soft warm highlights and bevels. Whole object centered and fully visible, about 2 units wide and 3 units tall. Generous transparent margins. Absolutely no background, no ground, no text, no characters, no UI, no surrounding scenery, no cast shadow beyond the object. Preserve true alpha transparency.",
+      "reference": "assets/game/room-07.png",
+      "mode": "Built-in image_gen tool; reference image edit; original PNG copied unchanged"
+    }
+  ]
+}

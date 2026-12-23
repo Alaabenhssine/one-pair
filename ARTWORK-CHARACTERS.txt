@@ -1,0 +1,4 @@
+ONE PAIR v0.7 character and cosmetic artwork
+
+Four character atlases, the three-style boots atlas, isolated scarf and clean wardrobe scene. Exact generation prompts and reference filenames are included.
+Generated with the built-in image tool from supplied flattened client screens. Original transparent outputs are unchanged; source region bounds and animation are in scripts/friend.gd in the full project. These reconstructions are not certified pixel-identical to original source artwork.

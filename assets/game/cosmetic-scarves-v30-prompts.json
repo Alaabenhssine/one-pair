@@ -1,0 +1,8 @@
+{
+  "tool": "Built-in image generation",
+  "date": "2026-11-05",
+  "asset": "cosmetic-scarves-v30.png",
+  "reference": "coral-scarf-v1.png",
+  "transparent_background": true,
+  "prompt": "Create a single transparent PNG sprite atlas for ONE PAIR, a soft handmade clay garden phone game. Use the supplied green scarf only as the exact shape, material and camera reference. Output one square atlas with TWO completely separate horizontal rows: top row one powder BLUE knitted neck scarf, bottom row one warm ROSE PINK knitted neck scarf. Both must match the reference's shallow curved front band, short loose knot and two tassel ends at the RIGHT side; same frontal view, thick tactile stitches, soft ambient shading within yarn, no body or neck. Keep each scarf the same horizontal silhouette and aspect ratio as the reference scarf itself (about 2 to 1), do not elongate the tassels. Each row should occupy x=8% to92%, top row y=7% to44%, bottom row y=57% to94%. Clean actual alpha transparency everywhere outside the yarn, including the open space above the curved band. No background, floor, cast shadow, gradient glow, white outlines, grid, labels, text, extra accessories, border, or color swatches. The colors must be clearly light blue and soft pink, not dark teal or green."
+}
